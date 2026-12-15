@@ -79,4 +79,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+<url>
+    <loc>https://alvarado-asociados-landing.vercel.app/blog/devolucion-de-saldo-a-favor-sat-que-hacer</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
